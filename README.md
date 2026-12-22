@@ -55,11 +55,17 @@ Sorted by GitHub stars (descending):
 - **[Tryton](https://github.com/tryton/tryton)** <a href="https://github.com/tryton/tryton/stargazers"><img src="https://img.shields.io/github/stars/tryton/tryton?style=social&color=white" alt="Tryton GitHub Stars"/></a> — Three-tier high-level general-purpose application platform with enterprise accounting and analytic modules.
 - **[FrontAccounting](https://github.com/FrontAccountingERP/FA)** <a href="https://github.com/FrontAccountingERP/FA/stargazers"><img src="https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white" alt="FrontAccounting GitHub Stars"/></a> — Simple, web-based open-source ERP and accounting system for small-to-medium enterprises.
 
+## 💖 Support
+
+Thank you for visiting and using this repository! 🙏 If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it to customize for your team
+- 📢 **Sharing** it with your network
+
+☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
+
+---
+
 ## ⭐ Star History
 
-<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Accounting-Software&Timeline" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Accounting-Software_growth.svg">
-    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Accounting-Software_growth.svg">
-  </picture>
-</a>
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Accounting-Software&type=date&legend=top-left)
